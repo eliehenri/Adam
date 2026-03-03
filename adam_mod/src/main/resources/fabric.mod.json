@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "adam-controller",
+  "version": "${version}",
+  "name": "Adam Controller",
+  "description": "HTTP server for AI-driven Minecraft control (no mouse/focus required)",
+  "authors": ["AdamAI"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.adamai.controller.AdamControllerMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.21",
+    "java": ">=21"
+  }
+}

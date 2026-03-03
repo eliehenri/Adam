@@ -1,0 +1,320 @@
+[
+  {
+    "step": 7,
+    "timestamp": "2026-02-25T16:47:18",
+    "note": "Breaking oak logs takes ~4s of ATTACK",
+    "context": " The image shows a screenshot from a Minecraft game where the perspective appears to be that of an observer or spectator mode. In this scene:\n\n- **Terrain**: The ground is covered with grass blocks, a"
+  },
+  {
+    "step": 150,
+    "timestamp": "2026-02-27T19:50:12",
+    "note": "I need to gather oak logs before I can craft a wooden pickaxe.",
+    "context": "At (15, 46, -17). facing stone. Surrounded by: andesite (273), diorite (247), stone (211), granite (77), iron_ore (14), copper_ore (7).\nTime: afternoon. Weather: clear. Biome: plains."
+  },
+  {
+    "step": 183,
+    "timestamp": "2026-02-27T20:25:20",
+    "note": "Moved to a different biome (forest) in search of oak logs.",
+    "context": "At (13, 47, -13). facing stone. Surrounded by: stone (226), diorite (226), andesite (198), granite (121), water (20), copper_ore (19), iron_ore (3).\nTime: morning. Weather: clear. Biome: plains."
+  },
+  {
+    "step": 210,
+    "timestamp": "2026-02-27T20:43:38",
+    "note": "Craft a wooden_pickaxe before attempting to navigate further or mine cobblestone.",
+    "context": "At (14, 46, -17). facing stone. Surrounded by: andesite (272), diorite (242), stone (203), granite (75), iron_ore (14), copper_ore (7).\nTime: dawn. Weather: clear. Biome: plains."
+  },
+  {
+    "step": 251,
+    "timestamp": "2026-02-27T20:59:07",
+    "note": "I need to gather wood first before building a crafting table and then proceed with crafting the pickaxe.",
+    "context": "At (15, 46, -17). facing stone. Surrounded by: andesite (272), diorite (242), stone (203), granite (75), iron_ore (14), copper_ore (7).\nTime: night. Weather: clear. Biome: plains."
+  },
+  {
+    "step": 258,
+    "timestamp": "2026-02-27T21:02:03",
+    "note": "Discovered that gathering oak logs and creating a crafting table is necessary to proceed with more complex items.",
+    "context": "At (15, 46, -17). facing stone. Surrounded by: andesite (272), diorite (242), stone (203), granite (75), iron_ore (14), copper_ore (7).\nTime: night. Weather: clear. Biome: plains."
+  },
+  {
+    "step": 265,
+    "timestamp": "2026-02-27T21:06:55",
+    "note": "Failed to find oak logs in the plains area. Need to explore other biomes.",
+    "context": "At (15, 44, -17). facing andesite. Surrounded by: andesite (377), diorite (192), stone (157), granite (73), copper_ore (12), iron_ore (10).\nTime: morning. Weather: clear. Biome: plains."
+  },
+  {
+    "step": 289,
+    "timestamp": "2026-02-27T21:29:47",
+    "note": "Failed to find iron ore or cobblestone in the plains area. Need to explore other biomes for resources.",
+    "context": "At (13, 44, -17). facing diorite. Surrounded by: andesite (311), diorite (227), stone (177), granite (68), copper_ore (15), iron_ore (8), dirt (3), coal_ore (1).\nTime: afternoon. Weather: clear. Biome"
+  },
+  {
+    "step": 290,
+    "timestamp": "2026-02-27T21:30:36",
+    "note": "Failed to find iron ore or cobblestone in plains. Need to explore other biomes.",
+    "context": "At (13, 44, -16). facing diorite. Surrounded by: andesite (311), diorite (227), stone (177), granite (68), copper_ore (15), iron_ore (8), dirt (3), coal_ore (1).\nTime: afternoon. Weather: clear. Biome"
+  },
+  {
+    "step": 318,
+    "timestamp": "2026-02-27T21:50:45",
+    "note": "Failed to progress east due to path blockage. Need to explore other directions.",
+    "context": "At (14, 45, -17). facing stone. Surrounded by: andesite (377), diorite (183), stone (157), granite (73), copper_ore (12), iron_ore (8).\nTime: afternoon. Weather: clear. Biome: plains."
+  },
+  {
+    "step": 355,
+    "timestamp": "2026-02-27T22:25:48",
+    "note": "Realized plains are not a good biome for finding iron ores. Mountains or hills should be explored next.",
+    "context": "At (13, 44, -16). facing diorite. Surrounded by: stone (275), andesite (262), diorite (168), granite (79), copper_ore (21), dirt (5), iron_ore (2).\nTime: morning. Weather: clear. Biome: plains."
+  },
+  {
+    "step": 358,
+    "timestamp": "2026-02-27T22:29:18",
+    "note": "Moving to hills biome is required for finding iron ores.",
+    "context": "At (15, 42, -18). facing andesite. Surrounded by: stone (364), andesite (270), diorite (106), granite (64), copper_ore (18).\nTime: afternoon. Weather: clear. Biome: plains."
+  },
+  {
+    "step": 362,
+    "timestamp": "2026-02-27T22:30:55",
+    "note": "Crafting a wooden pickaxe is required to mine stone and iron ores.",
+    "context": "At (15, 42, -18). facing andesite. Surrounded by: stone (364), andesite (270), diorite (106), granite (64), copper_ore (18).\nTime: afternoon. Weather: clear. Biome: plains."
+  },
+  {
+    "step": 366,
+    "timestamp": "2026-02-27T22:32:30",
+    "note": "Crafting a wooden pickaxe is required before exploring new biomes or mining iron.",
+    "context": "At (15, 42, -18). facing andesite. Surrounded by: stone (364), andesite (270), diorite (106), granite (64), copper_ore (18).\nTime: afternoon. Weather: clear. Biome: plains."
+  },
+  {
+    "step": 369,
+    "timestamp": "2026-02-27T22:33:50",
+    "note": "Crafting a wooden_pickaxe is required before exploring new biomes or mining iron.",
+    "context": "At (15, 42, -18). facing andesite. Surrounded by: stone (364), andesite (270), diorite (106), granite (64), copper_ore (18).\nTime: afternoon. Weather: clear. Biome: plains."
+  },
+  {
+    "step": 387,
+    "timestamp": "2026-02-27T22:41:14",
+    "note": "Crafting table is a prerequisite to many important items.",
+    "context": "At (15, 42, -18). facing andesite. Surrounded by: stone (364), andesite (270), diorite (106), granite (64), copper_ore (18).\nTime: night. Weather: clear. Biome: plains."
+  },
+  {
+    "step": 516,
+    "timestamp": "2026-02-28T00:35:38",
+    "note": "Failed to find oak_log and establish shelter due to motor failure. Need to prioritize finding a safe spot.",
+    "context": "At (14, 15, -20). Surrounded by: stone (659), water (78), andesite (38), granite (34), coal_ore (15), copper_ore (12), lapis_ore (4).\nTime: night. Weather: clear. Biome: plains."
+  },
+  {
+    "step": 578,
+    "timestamp": "2026-02-28T01:38:09",
+    "note": "Failed to find oak logs due to motor issues and darkness. Need to establish a safe base first.",
+    "context": "At (15, 10, -21). facing stone. Surrounded by: stone (640), andesite (66), water (55), coal_ore (19), dripstone_block (11), deepslate (8), copper_ore (7), granite (6).\nTime: night. Weather: clear. Bio"
+  },
+  {
+    "step": 585,
+    "timestamp": "2026-02-28T01:43:58",
+    "note": "Crafting a wooden pickaxe is essential before attempting to gather wood and establish a base outside the dripstone caves.",
+    "context": "At (15, 11, -21). facing stone. Surrounded by: stone (661), andesite (73), coal_ore (23), granite (20), water (16), copper_ore (9), dripstone_block (6), gold_ore (2).\nTime: dawn. Weather: clear. Biome"
+  },
+  {
+    "step": 587,
+    "timestamp": "2026-02-28T01:45:47",
+    "note": "Crafting a wooden_pickaxe is necessary before gathering resources safely.",
+    "context": "At (14, 6, -21). facing deepslate. Surrounded by: stone (421), water (253), deepslate (132), bubble_column (15), dripstone_block (11), andesite (5), pointed_dripstone (3), gold_ore (1).\nTime: morning."
+  },
+  {
+    "step": 630,
+    "timestamp": "2026-02-28T02:24:23",
+    "note": "Crafting a wooden_pickaxe requires having sticks first.",
+    "context": "At (15, 51, -8). facing stone. Surrounded by: stone (582), diorite (75), granite (41), dirt (14), water (14), copper_ore (10), gravel (6), coal_ore (5).\nTime: morning. Weather: clear. Biome: plains."
+  },
+  {
+    "step": 855,
+    "timestamp": "2026-02-28T04:36:19",
+    "note": "Remember to gather logs before attempting stick or plank creation again.",
+    "context": "At (48, 56, -22). facing diorite. Surrounded by: diorite (151), dirt (145), grass_block (112), stone (47), granite (40), short_grass (5), copper_ore (2), coal_ore (2).\nTime: night. Weather: clear. Bio"
+  },
+  {
+    "step": 880,
+    "timestamp": "2026-02-28T04:56:44",
+    "note": "I need to make sure I have the necessary tools before attempting to gather oak_logs again.",
+    "context": "At (46, 40, -46). facing andesite. Surrounded by: stone (428), andesite (192), dirt (59), granite (57), coal_ore (7), glow_lichen (3), iron_ore (3), diorite (3).\nTime: night. Weather: clear. Biome: pl"
+  },
+  {
+    "step": 940,
+    "timestamp": "2026-02-28T05:24:07",
+    "note": "Failed to gather oak logs due to lack of necessary tools.",
+    "context": "At (55, 38, -33). facing stone. Surrounded by: stone (411), diorite (118), andesite (71), dirt (39), granite (33), lapis_ore (7), glow_lichen (1).\nTime: dawn. Weather: clear. Biome: plains."
+  },
+  {
+    "step": 989,
+    "timestamp": "2026-02-28T05:54:23",
+    "note": "I need to gather oak logs before I can make a wooden pickaxe. I should head back to my base where I have tools.",
+    "context": "At (55, 38, -33). facing stone. Surrounded by: stone (411), diorite (118), andesite (71), dirt (39), granite (33), lapis_ore (7), glow_lichen (1).\nTime: dusk. Weather: raining. Biome: plains."
+  },
+  {
+    "step": 995,
+    "timestamp": "2026-02-28T05:56:45",
+    "note": "Needed oak logs to craft items at base.",
+    "context": "At (55, 38, -33). facing stone. Surrounded by: stone (411), diorite (118), andesite (71), dirt (39), granite (33), lapis_ore (7), glow_lichen (1).\nTime: night. Weather: raining. Biome: plains."
+  },
+  {
+    "step": 1023,
+    "timestamp": "2026-02-28T06:07:25",
+    "note": "Realized I can't mine stone without a pickaxe and need to explore for cobblestone or iron ore.",
+    "context": "At (55, 38, -33). facing stone. Surrounded by: stone (411), diorite (118), andesite (71), dirt (39), granite (33), lapis_ore (7), glow_lichen (1).\nTime: morning. Weather: clear. Biome: plains."
+  },
+  {
+    "step": 1047,
+    "timestamp": "2026-02-28T06:27:34",
+    "note": "I should change my strategy after repeated failures. I need a new approach to get cobblestone or iron ore for the pickaxe.",
+    "context": "At (56, 39, -39). facing stone. Surrounded by: stone (477), diorite (161), granite (27), andesite (22), lapis_ore (4), dirt (2), glow_lichen (1).\nTime: morning. Weather: clear. Biome: plains."
+  },
+  {
+    "step": 1048,
+    "timestamp": "2026-02-28T06:28:20",
+    "note": "Realized I need to gather cobblestone or iron ore first before making a wooden pickaxe.",
+    "context": "At (55, 39, -35). facing stone. Surrounded by: stone (489), diorite (128), andesite (37), granite (18), dirt (12), lapis_ore (2), glow_lichen (1).\nTime: morning. Weather: clear. Biome: plains."
+  },
+  {
+    "step": 1053,
+    "timestamp": "2026-02-28T06:31:52",
+    "note": "Crafting a wooden pickaxe before mining is essential.",
+    "context": "At (55, 38, -34). facing stone. Surrounded by: stone (393), diorite (145), andesite (70), dirt (36), granite (33), lapis_ore (5), glow_lichen (1).\nTime: afternoon. Weather: clear. Biome: plains."
+  },
+  {
+    "step": 1065,
+    "timestamp": "2026-02-28T06:37:16",
+    "note": "Returned to My Base for crafting and safety.",
+    "context": "At (52, 40, -41). facing stone. Surrounded by: stone (503), diorite (109), granite (82), andesite (11), iron_ore (10), glow_lichen (4), coal_ore (1).\nTime: night. Weather: clear. Biome: plains."
+  },
+  {
+    "step": 1092,
+    "timestamp": "2026-02-28T06:52:57",
+    "note": "Frustration from multiple failed attempts to navigate back to base and inability to mine without a wooden_pickaxe",
+    "context": "At (54, 38, -33). facing stone. Surrounded by: stone (475), diorite (76), dirt (51), granite (33), andesite (27), lapis_ore (5), glow_lichen (1).\nTime: afternoon. Weather: clear. Biome: plains."
+  },
+  {
+    "step": 1147,
+    "timestamp": "2026-02-28T07:27:46",
+    "note": "Returned to My Base after failing multiple times to navigate back with insufficient tools. Created a wooden_pickaxe from oak logs found in nearby forest.",
+    "context": "At (40, 44, -2). facing stone. Surrounded by: stone (395), diorite (89), granite (85), andesite (27), dirt (21), coal_ore (16), copper_ore (4), iron_ore (1).\nTime: morning. Weather: clear. Biome: plai"
+  },
+  {
+    "step": 1188,
+    "timestamp": "2026-02-28T07:47:35",
+    "note": "Crafted a wooden_pickaxe and need to gather more materials for an iron_pickaxe",
+    "context": "At (55, 38, -33). facing stone. Surrounded by: stone (411), diorite (118), andesite (71), dirt (39), granite (33), lapis_ore (7), glow_lichen (1).\nTime: morning. Weather: clear. Biome: plains."
+  },
+  {
+    "step": 1229,
+    "timestamp": "2026-02-28T08:09:44",
+    "note": "To mine stone or ore efficiently, I need a pickaxe and cannot gather it directly with hands.",
+    "context": "At (55, 39, -33). facing stone. Surrounded by: stone (411), diorite (118), andesite (71), dirt (39), granite (33), lapis_ore (7), glow_lichen (1).\nTime: afternoon. Weather: clear. Biome: plains."
+  },
+  {
+    "step": 1274,
+    "timestamp": "2026-02-28T08:28:25",
+    "note": "I must prioritize gathering the necessary resources to craft a wooden_pickaxe before venturing further or attempting to gather stone.",
+    "context": "At (55, 38, -33). facing stone. Surrounded by: stone (411), diorite (118), andesite (71), dirt (39), granite (33), lapis_ore (7), glow_lichen (1).\nTime: morning. Weather: clear. Biome: plains."
+  },
+  {
+    "step": 1289,
+    "timestamp": "2026-02-28T08:35:08",
+    "note": "I need to successfully gather oak logs before attempting crafting again. My base is the safest place for this operation.",
+    "context": "At (55, 38, -33). facing stone. Surrounded by: stone (411), diorite (118), andesite (71), dirt (39), granite (33), lapis_ore (7), glow_lichen (1).\nTime: night. Weather: clear. Biome: plains."
+  },
+  {
+    "step": 1402,
+    "timestamp": "2026-02-28T09:39:11",
+    "note": "Returning to my base is necessary before gathering more materials to ensure I have the right tools.",
+    "context": "At (55, 38, -33). facing stone. Surrounded by: stone (411), diorite (118), andesite (71), dirt (39), granite (33), lapis_ore (7), glow_lichen (1).\nTime: night. Weather: clear. Biome: plains."
+  },
+  {
+    "step": 1408,
+    "timestamp": "2026-02-28T09:40:57",
+    "note": "Craft a wooden_pickaxe to gather stone effectively after building a crafting_table.",
+    "context": "At (55, 39, -33). facing stone. Surrounded by: stone (411), diorite (118), andesite (71), dirt (39), granite (33), lapis_ore (7), glow_lichen (1).\nTime: night. Weather: clear. Biome: plains."
+  },
+  {
+    "step": 1442,
+    "timestamp": "2026-02-28T09:54:24",
+    "note": "Crafted wooden_pickaxe after returning to base",
+    "context": "At (55, 38, -33). facing stone. Surrounded by: stone (411), diorite (118), andesite (71), dirt (39), granite (33), lapis_ore (7), glow_lichen (1).\nTime: dusk. Weather: thunderstorm. Biome: plains."
+  },
+  {
+    "step": 1444,
+    "timestamp": "2026-02-28T09:55:16",
+    "note": "Craft a wooden_pickaxe after gathering oak logs",
+    "context": "At (55, 38, -33). facing stone. Surrounded by: stone (411), diorite (118), andesite (71), dirt (39), granite (33), lapis_ore (7), glow_lichen (1).\nTime: night. Weather: raining. Biome: plains."
+  },
+  {
+    "step": 1454,
+    "timestamp": "2026-02-28T09:59:41",
+    "note": "Crafting a wooden pickaxe requires oak logs to be turned into planks first, and then crafting the pickaxe with those planks.",
+    "context": "At (55, 38, -33). facing stone. Surrounded by: stone (411), diorite (118), andesite (71), dirt (39), granite (33), lapis_ore (7), glow_lichen (1).\nTime: night. Weather: raining. Biome: plains."
+  },
+  {
+    "step": 1458,
+    "timestamp": "2026-02-28T10:02:13",
+    "note": "Failed attempts suggest possible issues in using the crafting table near my base. Need to verify proximity and interaction mechanics.",
+    "context": "At (55, 38, -33). facing stone. Surrounded by: stone (411), diorite (118), andesite (71), dirt (39), granite (33), lapis_ore (7), glow_lichen (1).\nTime: night. Weather: raining. Biome: plains."
+  },
+  {
+    "step": 1460,
+    "timestamp": "2026-02-28T10:03:10",
+    "note": "Failed to craft wooden_pickaxe at My Base due to missing necessary items or improper setup.",
+    "context": "At (55, 38, -33). facing stone. Surrounded by: stone (411), diorite (118), andesite (71), dirt (39), granite (33), lapis_ore (7), glow_lichen (1).\nTime: night. Weather: raining. Biome: plains."
+  },
+  {
+    "step": 1462,
+    "timestamp": "2026-02-28T10:04:07",
+    "note": "Failed to craft wooden_pickaxe due to missing materials. Need all required items and proper setup.",
+    "context": "At (55, 38, -33). facing stone. Surrounded by: stone (411), diorite (118), andesite (71), dirt (39), granite (33), lapis_ore (7), glow_lichen (1).\nTime: dawn. Weather: raining. Biome: plains."
+  },
+  {
+    "step": 1499,
+    "timestamp": "2026-02-28T10:28:53",
+    "note": "Failed to craft wooden_pickaxe due to missing materials.",
+    "context": "At (55, 38, -33). facing stone. Surrounded by: stone (411), diorite (118), andesite (71), dirt (39), granite (33), lapis_ore (7), glow_lichen (1).\nTime: morning. Weather: clear. Biome: plains."
+  },
+  {
+    "step": 1500,
+    "timestamp": "2026-02-28T10:29:13",
+    "note": "Crafting a wooden_pickaxe requires oak_logs to be processed into sticks and planks first.",
+    "context": "At (55, 38, -33). facing stone. Surrounded by: stone (411), diorite (118), andesite (71), dirt (39), granite (33), lapis_ore (7), glow_lichen (1).\nTime: afternoon. Weather: clear. Biome: plains."
+  },
+  {
+    "step": 1544,
+    "timestamp": "2026-02-28T10:52:58",
+    "note": "Crafting a wooden_pickaxe requires oak_logs to be processed into sticks and planks first.",
+    "context": "At (55, 38, -33). facing stone. Surrounded by: stone (411), diorite (118), andesite (71), dirt (39), granite (33), lapis_ore (7), glow_lichen (1).\nTime: afternoon. Weather: clear. Biome: plains."
+  },
+  {
+    "step": 1585,
+    "timestamp": "2026-02-28T11:15:20",
+    "note": "I need to gather oak logs before I can craft a wooden pickaxe.",
+    "context": "At (55, 38, -33). facing stone. Surrounded by: stone (411), diorite (118), andesite (71), dirt (39), granite (33), lapis_ore (7), glow_lichen (1).\nTime: night. Weather: clear. Biome: plains."
+  },
+  {
+    "step": 1591,
+    "timestamp": "2026-02-28T11:17:17",
+    "note": "Crafting a wooden_pickaxe requires first making planks from oak_logs and sticks from the planks.",
+    "context": "At (55, 39, -33). facing stone. Surrounded by: stone (411), diorite (118), andesite (71), dirt (39), granite (33), lapis_ore (7), glow_lichen (1).\nTime: night. Weather: clear. Biome: plains."
+  },
+  {
+    "step": 1600,
+    "timestamp": "2026-02-28T11:20:57",
+    "note": "Crafting a wooden_pickaxe requires making planks from oak_logs first.",
+    "context": "At (55, 38, -33). facing stone. Surrounded by: stone (411), diorite (118), andesite (71), dirt (39), granite (33), lapis_ore (7), glow_lichen (1).\nTime: night. Weather: raining. Biome: plains."
+  },
+  {
+    "step": 1631,
+    "timestamp": "2026-02-28T11:33:14",
+    "note": "Crafting a wooden_pickaxe requires making oak_planks first. Failure comes from trying to mine stone without proper tools.",
+    "context": "At (55, 38, -33). facing stone. Surrounded by: stone (411), diorite (118), andesite (71), dirt (39), granite (33), lapis_ore (7), glow_lichen (1).\nTime: afternoon. Weather: raining. Biome: plains."
+  },
+  {
+    "step": 1647,
+    "timestamp": "2026-02-28T11:39:34",
+    "note": "Crafting oak_planks and wooden_pickaxe at My Base before continuing mission",
+    "context": "At (55, 38, -33). facing stone. Surrounded by: stone (411), diorite (118), andesite (71), dirt (39), granite (33), lapis_ore (7), glow_lichen (1).\nTime: night. Weather: clear. Biome: plains."
+  }
+]

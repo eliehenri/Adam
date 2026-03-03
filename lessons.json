@@ -1,0 +1,64 @@
+[
+  {
+    "id": "lesson_000001",
+    "mission": "Survive the night and gather resources",
+    "keywords": [
+      "long",
+      "survive",
+      "night",
+      "attack",
+      "hold",
+      "breaking",
+      "enough",
+      "logs",
+      "sure",
+      "gather",
+      "resources",
+      "earlier",
+      "time",
+      "forgot"
+    ],
+    "failure_type": "damage",
+    "what_happened": "TAKING DAMAGE! Lost 2.0 HP (now 18.0). Something is attacking you or you are falling. React immediately!",
+    "lesson": "I forgot to hold ATTACK long enough when breaking logs earlier. I'll make sure to do that this time.",
+    "context": {
+      "targeted_block": "sand",
+      "inventory_items": [
+        "red_sand",
+        "stick",
+        "sand"
+      ],
+      "biome": "river"
+    },
+    "created": "2026-02-26T16:33:29",
+    "times_relevant": 386
+  },
+  {
+    "id": "lesson_000002",
+    "mission": "Survive the night and gather resources",
+    "keywords": [
+      "looking",
+      "survive",
+      "hole",
+      "night",
+      "stuck",
+      "now",
+      "gather",
+      "attacking",
+      "resources",
+      "block",
+      "what",
+      "checked"
+    ],
+    "failure_type": "stuck",
+    "what_happened": "STUCK! You are attacking 'stone' but you have NO PICKAXE. You CANNOT mine stone/ore by hand — STOP attacking stone entirely! You are looking DOWN (pitch=90). LOOK_UP (3.0) first! Try LOOK_UP (3.0), JU",
+    "lesson": "I should have checked what block I was looking at before attacking; now I'm stuck in a hole.",
+    "context": {
+      "targeted_block": "stone",
+      "inventory_items": [],
+      "biome": "wooded_badlands"
+    },
+    "created": "2026-02-26T16:41:09",
+    "times_relevant": 34
+  }
+]

@@ -1,0 +1,13 @@
+Prompt innitial
+
+J'aimerais que tu m'aides à construire le projet suivant:
+
+Installer des modèles IA en local sur un ordinateur en local
+
+J'aimerais que ces modèles jouent à Minecraft et aient exactement les mêmes accès qu'un utilisateur sur le jeu + qu'ils puissent soient libre de gérer leur mémoire comme ils le souhaite pour apprendre, se développer, s'améliorer
+
+Mon but n'est pas tellement de construire un système pour que des modèles puissent jouer à Minecraft mais de pouvoir les étudier grâce à la capture de leur écran (en streaming et enregistré) 
+
+Commençons par leur permettre de jouer à Minecraft en mode survie local, puis nous créerons un serveurs permettant à plusieurs joueurs (IA) de jouer ensemble 
+
+J'aimerais que tu m'aides à construire ce projet du début à la fin

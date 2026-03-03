@@ -1,0 +1,74 @@
+[
+  {
+    "id": "skill_000001",
+    "mission": "Navigate back to My Base for crafting and safety",
+    "keywords": [
+      "navigate",
+      "base",
+      "crafting",
+      "back",
+      "safety"
+    ],
+    "context": {
+      "biome": "plains",
+      "required_items": [],
+      "nearby_blocks": [
+        "stone",
+        "diorite",
+        "andesite",
+        "granite",
+        "dirt",
+        "lapis_ore",
+        "glow_lichen"
+      ],
+      "had_crafting_table": false
+    },
+    "actions": [
+      {
+        "action": "gather",
+        "type": "gather",
+        "target": "oak_log",
+        "count": 4,
+        "reason": "need wood"
+      }
+    ],
+    "success_count": 1,
+    "created": "2026-02-28T06:54:13",
+    "last_used": "2026-02-28T06:54:13"
+  },
+  {
+    "id": "skill_000002",
+    "mission": "Craft a wooden_pickaxe after gathering oak logs",
+    "keywords": [
+      "craft",
+      "wooden_pickaxe",
+      "gathering",
+      "oak",
+      "logs"
+    ],
+    "context": {
+      "biome": "plains",
+      "required_items": [],
+      "nearby_blocks": [
+        "stone",
+        "diorite",
+        "andesite",
+        "dirt",
+        "granite",
+        "lapis_ore",
+        "glow_lichen"
+      ],
+      "had_crafting_table": false
+    },
+    "actions": [
+      {
+        "action": "navigate",
+        "type": "navigate",
+        "destination": "My Base"
+      }
+    ],
+    "success_count": 1,
+    "created": "2026-02-28T06:54:32",
+    "last_used": "2026-02-28T06:54:32"
+  }
+]

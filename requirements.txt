@@ -1,0 +1,5 @@
+requests
+pyautogui
+Pillow
+numpy
+pygetwindow
